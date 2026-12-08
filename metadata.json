@@ -1,0 +1,6 @@
+{
+  "name": "PINCHSERVE",
+  "description": "Every Request Matters. Every Experience Counts. A hospitality service-improvement platform built for restaurants, cafés, bars, lounges, and hotels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
