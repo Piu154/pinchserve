@@ -4,23 +4,22 @@
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 
-  --color-ivory: #FAF8F4;
-  --color-cream: #F4EFE6;
-  --color-sage-mist: #EEF3F0;
-  --color-charcoal: #1C2220;
-  --color-slate-muted: #56605C;
-  --color-forest: #234E40;
-  --color-forest-hover: #1A3B30;
-  --color-sage-accent: #5C8374;
-  --color-amber-brass: #B6763C;
-  --color-border-warm: #E4E0D8;
+  --color-obsidian: #0A0B0A;
+  --color-charcoal: #111312;
+  --color-onyx: #161918;
+  --color-ivory: #F5F2EB;
+  --color-stone-muted: #A5A198;
+  --color-champagne: #C89B62;
+  --color-champagne-hover: #D9AD75;
+  --color-sage-muted: #7DA392;
 }
 
 @layer base {
   html {
     font-family: var(--font-sans);
-    color: #1C2220;
-    background-color: #FAF8F4;
+    color: #F5F2EB;
+    background-color: #0A0B0A;
+    color-scheme: dark;
     scroll-behavior: smooth;
   }
 

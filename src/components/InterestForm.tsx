@@ -243,7 +243,7 @@ export function InterestForm() {
   };
 
   return (
-    <section id="register" className="py-20 md:py-28 bg-[#EEF3F0] border-b border-[#DCE4DF]">
+    <section id="register" className="py-20 md:py-28 bg-[#111312] border-b border-white/10">
       {/* Hidden iframe and form for cross-origin Google Apps Script POST + postMessage */}
       <iframe
         name={HIDDEN_IFRAME_NAME}
@@ -272,33 +272,33 @@ export function InterestForm() {
 
       <div className="max-w-[1000px] mx-auto px-6">
         <div className="max-w-2xl mx-auto text-center mb-12">
-          <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#234E40] mb-3">
-            Register Your Interest
+          <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#C89B62] mb-3">
+            Pilot Launch · Early Testing
           </p>
-          <h2 className="font-editorial text-3xl md:text-[42px] font-medium text-[#1C2220] leading-[1.14] tracking-[-0.015em] mb-4">
-            Is Your Business Ready for Better Service?
+          <h2 className="font-editorial text-3xl md:text-[42px] font-medium text-[#F5F2EB] leading-[1.14] tracking-[-0.015em] mb-4">
+            Join Our Pilot Launch for Better Service
           </h2>
-          <p className="text-base text-[#56605C] leading-[1.6]">
-            Operate a restaurant, café, bar, lounge, or hotel? Share your details for an early introduction.
+          <p className="text-base text-[#A5A198] leading-[1.6]">
+            Operate a restaurant, café, bar, lounge, or hotel? Register below to test PinchServe in our upcoming pilot.
           </p>
         </div>
 
-        <div className="bg-white rounded-2xl border border-[#DCE4DF] shadow-sm p-6 sm:p-10 md:p-12">
+        <div className="bg-[#161918] rounded-2xl border border-white/12 p-6 sm:p-10 md:p-12">
           {isSubmitted ? (
             <div className="py-8 text-center max-w-lg mx-auto" role="status" aria-live="polite">
-              <div className="w-14 h-14 rounded-full bg-[#EEF3F0] border border-[#DCE4DF] text-[#234E40] flex items-center justify-center mx-auto mb-5">
+              <div className="w-14 h-14 rounded-full bg-[#1F2724] border border-[#7DA392]/40 text-[#7DA392] flex items-center justify-center mx-auto mb-5">
                 <CheckCircle2 className="w-7 h-7" />
               </div>
-              <h3 className="font-editorial text-2xl md:text-3xl font-medium text-[#1C2220] mb-3">
+              <h3 className="font-editorial text-2xl md:text-3xl font-medium text-[#F5F2EB] mb-3">
                 Thank You for Your Interest!
               </h3>
-              <p className="text-[15px] md:text-base text-[#56605C] leading-[1.65] mb-7">
+              <p className="text-[15px] md:text-base text-[#A5A198] leading-[1.65] mb-7">
                 We’re excited to learn more about your business and explore how better service experiences could make a difference.
               </p>
               <button
                 type="button"
                 onClick={() => setIsSubmitted(false)}
-                className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-[#234E40] bg-[#EEF3F0] hover:bg-[#E1EAE4] rounded-lg transition-colors"
+                className="inline-flex items-center justify-center px-5 py-2.5 text-sm font-semibold text-[#0A0B0A] bg-[#C89B62] hover:bg-[#D9AD75] rounded-lg transition-colors"
               >
                 Submit Another Inquiry
               </button>
@@ -321,8 +321,8 @@ export function InterestForm() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
-                  <label htmlFor="fullName" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                    Full Name <span className="text-[#B6763C]">*</span>
+                  <label htmlFor="fullName" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                    Full Name <span className="text-[#C89B62]">*</span>
                   </label>
                   <input
                     id="fullName"
@@ -333,20 +333,20 @@ export function InterestForm() {
                     value={form.fullName}
                     onChange={(e) => updateField('fullName', e.target.value)}
                     aria-invalid={Boolean(errors.fullName)}
-                    className={`w-full rounded-lg border bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] placeholder:text-[#8B918E] transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#234E40]/20 ${
+                    className={`w-full rounded-lg border bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] placeholder:text-[#6D6A63] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25 ${
                       errors.fullName
-                        ? 'border-[#B43C3C] focus:border-[#B43C3C]'
-                        : 'border-[#D8D3C8] hover:border-[#B8B2A4] focus:border-[#234E40]'
+                        ? 'border-[#E06C6C] focus:border-[#E06C6C]'
+                        : 'border-white/15 hover:border-white/25 focus:border-[#C89B62]'
                     }`}
                   />
                   {errors.fullName && (
-                    <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.fullName}</p>
+                    <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.fullName}</p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="businessName" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                    Business / Establishment Name <span className="text-[#B6763C]">*</span>
+                  <label htmlFor="businessName" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                    Business / Establishment Name <span className="text-[#C89B62]">*</span>
                   </label>
                   <input
                     id="businessName"
@@ -357,20 +357,20 @@ export function InterestForm() {
                     value={form.businessName}
                     onChange={(e) => updateField('businessName', e.target.value)}
                     aria-invalid={Boolean(errors.businessName)}
-                    className={`w-full rounded-lg border bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] placeholder:text-[#8B918E] transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#234E40]/20 ${
+                    className={`w-full rounded-lg border bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] placeholder:text-[#6D6A63] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25 ${
                       errors.businessName
-                        ? 'border-[#B43C3C] focus:border-[#B43C3C]'
-                        : 'border-[#D8D3C8] hover:border-[#B8B2A4] focus:border-[#234E40]'
+                        ? 'border-[#E06C6C] focus:border-[#E06C6C]'
+                        : 'border-white/15 hover:border-white/25 focus:border-[#C89B62]'
                     }`}
                   />
                   {errors.businessName && (
-                    <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.businessName}</p>
+                    <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.businessName}</p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="email" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                    Email Address <span className="text-[#B6763C]">*</span>
+                  <label htmlFor="email" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                    Email Address <span className="text-[#C89B62]">*</span>
                   </label>
                   <input
                     id="email"
@@ -381,20 +381,20 @@ export function InterestForm() {
                     value={form.email}
                     onChange={(e) => updateField('email', e.target.value)}
                     aria-invalid={Boolean(errors.email)}
-                    className={`w-full rounded-lg border bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] placeholder:text-[#8B918E] transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#234E40]/20 ${
+                    className={`w-full rounded-lg border bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] placeholder:text-[#6D6A63] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25 ${
                       errors.email
-                        ? 'border-[#B43C3C] focus:border-[#B43C3C]'
-                        : 'border-[#D8D3C8] hover:border-[#B8B2A4] focus:border-[#234E40]'
+                        ? 'border-[#E06C6C] focus:border-[#E06C6C]'
+                        : 'border-white/15 hover:border-white/25 focus:border-[#C89B62]'
                     }`}
                   />
                   {errors.email && (
-                    <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.email}</p>
+                    <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.email}</p>
                   )}
                 </div>
 
                 <div>
-                  <label htmlFor="phone" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                    Contact Number <span className="text-xs font-normal text-[#56605C]">(Optional)</span>
+                  <label htmlFor="phone" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                    Contact Number <span className="text-xs font-normal text-[#A5A198]">(Optional)</span>
                   </label>
                   <input
                     id="phone"
@@ -404,21 +404,21 @@ export function InterestForm() {
                     value={form.phone}
                     onChange={(e) => updateField('phone', e.target.value)}
                     aria-invalid={Boolean(errors.phone)}
-                    className={`w-full rounded-lg border bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] placeholder:text-[#8B918E] transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#234E40]/20 ${
+                    className={`w-full rounded-lg border bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] placeholder:text-[#6D6A63] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25 ${
                       errors.phone
-                        ? 'border-[#B43C3C] focus:border-[#B43C3C]'
-                        : 'border-[#D8D3C8] hover:border-[#B8B2A4] focus:border-[#234E40]'
+                        ? 'border-[#E06C6C] focus:border-[#E06C6C]'
+                        : 'border-white/15 hover:border-white/25 focus:border-[#C89B62]'
                     }`}
                   />
                   {errors.phone && (
-                    <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.phone}</p>
+                    <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.phone}</p>
                   )}
                 </div>
               </div>
 
               <div>
-                <label htmlFor="businessCategory" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                  Business Category <span className="text-[#B6763C]">*</span>
+                <label htmlFor="businessCategory" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                  Business Category <span className="text-[#C89B62]">*</span>
                 </label>
                 <select
                   id="businessCategory"
@@ -427,30 +427,30 @@ export function InterestForm() {
                   value={form.businessCategory}
                   onChange={(e) => updateField('businessCategory', e.target.value)}
                   aria-invalid={Boolean(errors.businessCategory)}
-                  className={`w-full rounded-lg border bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#234E40]/20 ${
+                  className={`w-full rounded-lg border bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] transition-colors focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25 ${
                     errors.businessCategory
-                      ? 'border-[#B43C3C] focus:border-[#B43C3C]'
-                      : 'border-[#D8D3C8] hover:border-[#B8B2A4] focus:border-[#234E40]'
+                      ? 'border-[#E06C6C] focus:border-[#E06C6C]'
+                      : 'border-white/15 hover:border-white/25 focus:border-[#C89B62]'
                   }`}
                 >
-                  <option value="" disabled>
+                  <option value="" disabled className="bg-[#0D0F0E] text-[#6D6A63]">
                     Select your hospitality venue type
                   </option>
                   {BUSINESS_CATEGORIES.map((category) => (
-                    <option key={category} value={category}>
+                    <option key={category} value={category} className="bg-[#0D0F0E] text-[#F5F2EB]">
                       {category}
                     </option>
                   ))}
                 </select>
                 {errors.businessCategory && (
-                  <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.businessCategory}</p>
+                  <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.businessCategory}</p>
                 )}
               </div>
 
               <fieldset>
-                <legend className="block text-sm font-semibold text-[#1C2220] mb-3">
+                <legend className="block text-sm font-semibold text-[#F5F2EB] mb-3">
                   Would you be interested in learning more about PinchServe?{' '}
-                  <span className="text-[#B6763C]">*</span>
+                  <span className="text-[#C89B62]">*</span>
                 </legend>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                   {INTEREST_OPTIONS.map((option) => {
@@ -460,8 +460,8 @@ export function InterestForm() {
                         key={option}
                         className={`flex items-start gap-3 p-3.5 rounded-lg border cursor-pointer transition-colors ${
                           isSelected
-                            ? 'bg-[#EEF3F0] border-[#234E40] text-[#1C2220]'
-                            : 'bg-[#FAF8F4]/60 border-[#D8D3C8] text-[#333C38] hover:border-[#5C8374]'
+                            ? 'bg-[#211E17] border-[#C89B62] text-[#F5F2EB]'
+                            : 'bg-[#0D0F0E] border-white/12 text-[#D1CDC4] hover:border-white/25'
                         }`}
                       >
                         <input
@@ -470,7 +470,7 @@ export function InterestForm() {
                           value={option}
                           checked={isSelected}
                           onChange={(e) => updateField('interestLevel', e.target.value)}
-                          className="mt-0.5 h-4 w-4 accent-[#234E40] shrink-0"
+                          className="mt-0.5 h-4 w-4 accent-[#C89B62] shrink-0"
                         />
                         <span className="text-sm font-medium leading-snug">{option}</span>
                       </label>
@@ -478,13 +478,13 @@ export function InterestForm() {
                   })}
                 </div>
                 {errors.interestLevel && (
-                  <p className="mt-2 text-xs font-medium text-[#B43C3C]">{errors.interestLevel}</p>
+                  <p className="mt-2 text-xs font-medium text-[#F28B82]">{errors.interestLevel}</p>
                 )}
               </fieldset>
 
               <div>
-                <label htmlFor="additionalComments" className="block text-sm font-semibold text-[#1C2220] mb-2">
-                  Additional Comments <span className="text-xs font-normal text-[#56605C]">(Optional)</span>
+                <label htmlFor="additionalComments" className="block text-sm font-semibold text-[#F5F2EB] mb-2">
+                  Additional Comments <span className="text-xs font-normal text-[#A5A198]">(Optional)</span>
                 </label>
                 <textarea
                   id="additionalComments"
@@ -493,7 +493,7 @@ export function InterestForm() {
                   placeholder="Share anything about your venue, team size, or what you hope to improve in guest service..."
                   value={form.additionalComments}
                   onChange={(e) => updateField('additionalComments', e.target.value)}
-                  className="w-full rounded-lg border border-[#D8D3C8] hover:border-[#B8B2A4] bg-[#FAF8F4]/60 px-4 py-3 text-[15px] text-[#1C2220] placeholder:text-[#8B918E] transition-colors focus:bg-white focus:border-[#234E40] focus:outline-none focus:ring-2 focus:ring-[#234E40]/20"
+                  className="w-full rounded-lg border border-white/15 hover:border-white/25 bg-[#0D0F0E] px-4 py-3 text-[15px] text-[#F5F2EB] placeholder:text-[#6D6A63] transition-colors focus:border-[#C89B62] focus:outline-none focus:ring-2 focus:ring-[#C89B62]/25"
                 />
               </div>
 
@@ -504,39 +504,39 @@ export function InterestForm() {
                     checked={form.marketingConsent}
                     onChange={(e) => updateField('marketingConsent', e.target.checked)}
                     aria-invalid={Boolean(errors.marketingConsent)}
-                    className="mt-1 h-4 w-4 rounded accent-[#234E40] shrink-0"
+                    className="mt-1 h-4 w-4 rounded accent-[#C89B62] shrink-0"
                   />
-                  <span className="text-sm text-[#4C5551] leading-relaxed">
+                  <span className="text-sm text-[#B8B3A9] leading-relaxed">
                     I agree to receive updates and follow-up communication about PinchServe.{' '}
-                    <span className="text-[#B6763C]">*</span>
+                    <span className="text-[#C89B62]">*</span>
                   </span>
                 </label>
                 {errors.marketingConsent && (
-                  <p className="mt-1.5 text-xs font-medium text-[#B43C3C]">{errors.marketingConsent}</p>
+                  <p className="mt-1.5 text-xs font-medium text-[#F28B82]">{errors.marketingConsent}</p>
                 )}
               </div>
 
               {submitError && (
                 <div
                   role="alert"
-                  className="flex items-start gap-3 p-4 rounded-lg bg-[#FDF2F2] border border-[#EBC8C8] text-[#8E2A2A] text-sm"
+                  className="flex items-start gap-3 p-4 rounded-lg bg-[#2B1515] border border-[#8A3B3B] text-[#F7C6C6] text-sm"
                 >
-                  <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
+                  <AlertCircle className="w-5 h-5 shrink-0 mt-0.5 text-[#F28B82]" />
                   <div>
-                    <p className="font-semibold">Unable to submit right now</p>
-                    <p className="mt-0.5 text-[#8E2A2A]/90">{submitError}</p>
+                    <p className="font-semibold text-[#FCE2E2]">Unable to submit right now</p>
+                    <p className="mt-0.5 text-[#F7C6C6]/90">{submitError}</p>
                   </div>
                 </div>
               )}
 
               <div className="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-                <p className="text-xs text-[#56605C]">
+                <p className="text-xs text-[#9C988F]">
                   Your details are used solely to respond to your hospitality inquiry.
                 </p>
                 <button
                   type="submit"
                   disabled={isSubmitting}
-                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold text-white bg-[#234E40] hover:bg-[#1A3B30] disabled:opacity-65 disabled:cursor-not-allowed rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 shadow-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#234E40]"
+                  className="inline-flex items-center justify-center gap-2 px-7 py-3.5 text-sm font-semibold text-[#0A0B0A] bg-[#C89B62] hover:bg-[#D9AD75] disabled:opacity-65 disabled:cursor-not-allowed rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C89B62]"
                 >
                   {isSubmitting ? (
                     <>
