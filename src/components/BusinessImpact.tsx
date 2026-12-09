@@ -65,27 +65,24 @@ export function BusinessImpact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-          className="relative rounded-2xl overflow-hidden border border-white/12 aspect-[16/9] max-h-[420px] w-full mb-8"
+          className="rounded-2xl overflow-hidden border border-white/12 bg-[#151817] w-full mb-8"
         >
-          <EditorialImage
-            src="/src/assets/images/impact_bad_review_screen_1796791968817.jpg"
-            alt="Disappointed diner holding a smartphone showing a 1-star review reading Waited too long, ignored by staff, never coming back"
-            className="w-full h-full"
-            fallbackTitle="Lost Guest & 1-Star Review"
-          />
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#0A0B0A]/90 via-[#0A0B0A]/45 to-transparent"
-          />
-          <div className="absolute inset-x-0 bottom-0 p-6 md:p-8 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
-            <div>
-              <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#C89B62] mb-1">
-                After Poor Service
-              </p>
-              <p className="font-editorial text-lg md:text-2xl text-[#F5F2EB] font-medium">
-                A bad review posted online—and a guest who never returns.
-              </p>
-            </div>
+          <div className="aspect-[5/4] sm:aspect-[16/9] sm:max-h-[440px] w-full overflow-hidden">
+            <EditorialImage
+              src="/src/assets/images/impact_bad_review_screen_1796791968817.jpg"
+              alt="Disappointed diner holding a smartphone showing a 1-star review reading Waited too long, ignored by staff, never coming back"
+              className="w-full h-full"
+              imgClassName="object-[56%_50%] sm:object-center"
+              fallbackTitle="Lost Guest & 1-Star Review"
+            />
+          </div>
+          <div className="px-5 py-4 sm:px-7 sm:py-5 border-t border-white/10 bg-[#151817]">
+            <p className="text-xs font-semibold tracking-[0.14em] uppercase text-[#C89B62] mb-1">
+              After Poor Service
+            </p>
+            <p className="font-editorial text-lg md:text-2xl text-[#F5F2EB] font-medium leading-snug">
+              A bad review posted online—and a guest who never returns.
+            </p>
           </div>
         </motion.div>
 
